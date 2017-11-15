@@ -15,9 +15,13 @@
 * [Тривиальная задача на теорию погрешностей](http://paul.1gb.ru/iot/gauss/2.html)
 
 Для проектирования с помощью UML рекомендуется использовать следующие веб-ресурсы:
+
 [https://www.draw.io/](https://www.draw.io/)
+
 [http://plantuml.com/](http://plantuml.com/)
 
 Для написания кода веб-приложения рекомендуется использовать:
+
 [http://www.w3schools.com/html/html_intro.asp](http://www.w3schools.com/html/html_intro.asp) - справочник, примеры, тесты
+
 [https://notepad-plus-plus.org](https://notepad-plus-plus.org)
