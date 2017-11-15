@@ -1,4 +1,4 @@
-[[https://camo.githubusercontent.com/a8f6630a25f8096ca4b80bb4febcc6f167f38ddf/687474703a2f2f7777772e696e67656e696f732e726f2f656e6572676963612e726f2f77702d636f6e74656e742f75706c6f6164732f323031352f30372f736c6964655f657870657274697365312e6a7067]]
+![](https://camo.githubusercontent.com/a8f6630a25f8096ca4b80bb4febcc6f167f38ddf/687474703a2f2f7777772e696e67656e696f732e726f2f656e6572676963612e726f2f77702d636f6e74656e742f75706c6f6164732f323031352f30372f736c6964655f657870657274697365312e6a7067)
 # Курс лабораторных работ по сопровождению ПО
 ## В проекте предусматривается выполнение следующих индивидуальных задач:
 1. Проектирование пользовательского интерфейса
@@ -8,17 +8,16 @@
 Индивидуальные задачи должны выполняться в соответствии с общим планом лабораторных работ Конечной целью каждого студента является формирование личной страницы, являющейся электронным вариантом отчета по лабораторным работам Основным показателем качества выполнения лабораторных работ является соответствие результата требованиям, изложенным на личной странице в форме, соответствующей иерархической структуре работ Основным способом решения задач является прототипирование Все индивидуальные задачи должны регистрироваться в баг-трекере
 
 Типовой задачей каждого студента является разработка собственного одностраничного приложения (SPA, single page application), в качестве примеров можно взять следующие:
-
-1. [[https://www.w3schools.com/graphics/canvas_clock_start.asp][Часы]]
-2. [[https://www.w3schools.com/graphics/game_intro.asp][Простая графическая игра]]
-3. [[https://www.khanacademy.org/computing/computer-programming/programming-games-visualizations/programming-3d-shapes/a/rotating-3d-shapes][Простые геометрические преобразования]]
-4. [[http://paul.1gb.ru/iot/gauss/][Простая задача на метод Монте-Карло]]
-5. [[http://paul.1gb.ru/iot/gauss/2.html][Тривиальная задача на теорию погрешностей]]
+* [Простые часы](https://www.w3schools.com/graphics/canvas_clock_start.asp)
+* [Простая графическая игра](https://www.w3schools.com/graphics/game_intro.asp)
+* [Простые геометрические преобразования](https://www.khanacademy.org/computing/computer-programming/programming-games-visualizations/programming-3d-shapes/a/rotating-3d-shapes)
+* [Простая задача на метод Монте-Карло](http://paul.1gb.ru/iot/gauss/)
+* [Тривиальная задача на теорию погрешностей](http://paul.1gb.ru/iot/gauss/2.html)
 
 Для проектирования с помощью UML рекомендуется использовать следующие веб-ресурсы:
-https://www.draw.io/
-http://plantuml.com/
+[https://www.draw.io/](https://www.draw.io/)
+[http://plantuml.com/](http://plantuml.com/)
 
 Для написания кода веб-приложения рекомендуется использовать:
-http://www.w3schools.com/html/html_intro.asp - справочник, примеры, тесты
-https://notepad-plus-plus.org
+[http://www.w3schools.com/html/html_intro.asp](http://www.w3schools.com/html/html_intro.asp) - справочник, примеры, тесты
+[https://notepad-plus-plus.org](https://notepad-plus-plus.org)
