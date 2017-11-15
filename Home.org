@@ -1,4 +1,5 @@
-# Отчет по лабораторной работе
+[[https://camo.githubusercontent.com/a8f6630a25f8096ca4b80bb4febcc6f167f38ddf/687474703a2f2f7777772e696e67656e696f732e726f2f656e6572676963612e726f2f77702d636f6e74656e742f75706c6f6164732f323031352f30372f736c6964655f657870657274697365312e6a7067]]
+# Курс лабораторных работ по сопровождению ПО
 ## В проекте предусматривается выполнение следующих индивидуальных задач:
 1. Проектирование пользовательского интерфейса
 2. Проектирование информационного интерфейса
@@ -8,11 +9,11 @@
 
 Типовой задачей каждого студента является разработка собственного одностраничного приложения (SPA, single page application), в качестве примеров можно взять следующие:
 
-[[https://www.w3schools.com/graphics/canvas_clock_start.asp][Часы]]
-[[https://www.w3schools.com/graphics/game_intro.asp][Простая графическая игра]]
-[[https://www.khanacademy.org/computing/computer-programming/programming-games-visualizations/programming-3d-shapes/a/rotating-3d-shapes][Простые геометрические преобразования]]
-[[http://paul.1gb.ru/iot/gauss/][Простая задача на метод Монте-Карло]]
-[[http://paul.1gb.ru/iot/gauss/2.html][Тривиальная задача на теорию погрешностей]]
+1. [[https://www.w3schools.com/graphics/canvas_clock_start.asp][Часы]]
+2. [[https://www.w3schools.com/graphics/game_intro.asp][Простая графическая игра]]
+3. [[https://www.khanacademy.org/computing/computer-programming/programming-games-visualizations/programming-3d-shapes/a/rotating-3d-shapes][Простые геометрические преобразования]]
+4. [[http://paul.1gb.ru/iot/gauss/][Простая задача на метод Монте-Карло]]
+5. [[http://paul.1gb.ru/iot/gauss/2.html][Тривиальная задача на теорию погрешностей]]
 
 Для проектирования с помощью UML рекомендуется использовать следующие веб-ресурсы:
 https://www.draw.io/
